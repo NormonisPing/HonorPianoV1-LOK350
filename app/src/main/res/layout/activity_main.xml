@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0F19"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- 顶部标题与手机点歌提示 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="荣耀大屏钢琴课堂 V1 · 200首精选曲库"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_remote_tip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="手机浏览器打开 http://获取中:8899 可直接搜歌/点歌/上传MIDI"
+                android:textColor="#FFD166"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_tab_classic"
+            android:layout_width="175dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="经典名曲 (100首)"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btn_tab_douyin"
+            android:layout_width="185dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="抖音流行简化 (100首)"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btn_tab_custom"
+            android:layout_width="145dp"
+            android:layout_height="48dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="自传曲谱"
+            android:textColor="#7DD3FC"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- 图例提示 -->
+    <TextView
+        android:id="@+id/tv_list_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="10dp"
+        android:text="橙色音符=右手旋律(标1~5指法) · 蓝色音符=左手伴奏 · 遥控器选择曲目按确定键开始跟弹"
+        android:textColor="#94A3B8"
+        android:textSize="14sp" />
+
+    <ListView
+        android:id="@+id/lv_songs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#1E293B"
+        android:dividerHeight="8dp" />
+</LinearLayout>
